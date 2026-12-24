@@ -1,0 +1,25 @@
+{
+  "name": "square-button",
+  "version": "0.1.0",
+  "description": "The square buttons, each with their logo",
+  "repository": "github:teranos/square-button",
+  "type": "module",
+  "exports": {
+    ".": "./src/square-button.ts"
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "build": "bun build page-global.ts --target=browser --format=iife --minify --outfile=dist/square-button.js",
+    "test": "bun test",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@teranos/elements": "npm:@jsr/teranos__elements@^1.45.0"
+  },
+  "devDependencies": {
+    "happy-dom": "20.0.11",
+    "typescript": "5.7.2"
+  }
+}
