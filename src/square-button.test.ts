@@ -5,7 +5,7 @@ const google = { id: 'google', label: 'Google' };
 const settled = () => new Promise(done => setTimeout(done, 0));
 
 test('each with their logo, and it says who it is to who cannot see it', () => {
-    for (const id of ['mastodon', 'google', 'apple', 'github', 'atproto']) {
+    for (const id of ['mastodon', 'google', 'apple', 'github', 'azure', 'atproto']) {
         const { element } = squareButton({ id, label: `Sign in: ${id}` }, () => {});
         expect(element.querySelectorAll('svg path').length).toBeGreaterThan(0);
         expect(element.textContent).toBe('');

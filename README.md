@@ -17,6 +17,6 @@
 
     page.append(squareButton({ id: 'google', label: 'Google' }, signIn).element);
 
-「[Opus 5.6] `providerMark` is the logo without the button: mastodon, google, apple, github, atproto, and null for any other.」
+「[Opus 5.6] `providerMark` is the logo without the button: mastodon, google, apple, github, azure, atproto, and null for any other.」
 
 「[Opus 5.6] A page with no build of its own takes `dist/square-button.js`, which `bun run build` writes: `squareButton` and `providerMark` are on the page.」
